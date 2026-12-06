@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import CardComponent from './components/card-component'
+import CardComponent from './components/card-component';
+import FormComponent from './components/form-component.jsx';
 import './App.css'
 
 
@@ -11,8 +12,11 @@ import './App.css'
 
 function App() {
   return (
-    <div style= {{display: 'flex'}}>
-      {allComp}
+    <div>
+      <div style= {{display: 'flex'}}>
+        {allComp}
+      </div>
+      <section>   <FormComponent /></section>
     </div>
   )
 }
